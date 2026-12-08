@@ -1,0 +1,6 @@
+{
+  "name": "Avelin Code",
+  "description": "Advanced AI coding assistant and project workspace for Android supporting streaming code generation, multi-provider AI, and ZIP project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

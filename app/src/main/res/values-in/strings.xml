@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Avelin Code</string>
+    <string name="tagline">Studio Rekayasa AI Presisi</string>
+    <string name="new_chat">Obrolan Baru</string>
+    <string name="search_conversations">Cari percakapan…</string>
+    <string name="workspaces">Ruang Kerja Proyek</string>
+    <string name="settings">Pengaturan</string>
+    <string name="coding_mode">Mode Coding</string>
+    <string name="web_search">Pencarian Web</string>
+    <string name="ask_codex">Minta Avelin Code merancang, menulis kode, atau debug…</string>
+    <string name="stop_generation">Hentikan</string>
+    <string name="regenerate">Buat Ulang</string>
+    <string name="copy_response">Salin</string>
+    <string name="copy_code">Salin kode</string>
+    <string name="copied">Disalin ke papan klip</string>
+    <string name="edit_prompt">Ubah prompt</string>
+    <string name="export_zip">Ekspor ZIP</string>
+    <string name="save_file">Simpan file</string>
+    <string name="pinned_chats">Disematkan</string>
+    <string name="recent_chats">Terbaru</string>
+    <string name="archived_chats">Diarsipkan</string>
+    <string name="gemini_firebase_notice">Google Gemini bawaan memerlukan pengaktifan Firebase AI Logic. Konfigurasikan Anthropic, OpenAI, OpenRouter, atau Backend Proxy di Pengaturan untuk streaming langsung, atau lihat pratinjau respons sampel Gemini di bawah.</string>
+</resources>
